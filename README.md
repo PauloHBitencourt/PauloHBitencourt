@@ -4,18 +4,14 @@ Estudante de Sistemas de Informação em transição de carreira, focado em Dese
 
 ## 🛠️ Tecnologias com que trabalho
 
-- HTML
-- CSS
-- JavaScript
-- React
-- Vue.js
-- Node.js e Express
-- MongoDB
-- Git e GitHub
+- **Front-end:** React, Next.js, TypeScript, JavaScript, Vue.js, Tailwind CSS, HTML, CSS
+- **Back-end:** Node.js, Express, MongoDB
+- **Ferramentas:** Git, GitHub, ESLint, Prettier
 
 ## 🚀 Projetos em destaque
 
-- **Clínica Médica** — Sistema full stack para agendamento de consultas, com autenticação JWT, controle de acesso por perfil, painel administrativo e integração com APIs externas. Feito com Vue.js, Node.js, Express e MongoDB. [Ver aplicação](https://clinica-medica-sable.vercel.app/login) · _repositório em refatoração, em breve público_
+- **ASPPMT** — Site institucional e painel administrativo para a Associação dos Servidores da Prefeitura Municipal de Tubarão/SC, com benefícios e convênios, notícias, eventos e solicitação de associação. Feito com Next.js, TypeScript e Tailwind CSS. _Em desenvolvimento._
+- **Clínica Médica** — Sistema full stack para agendamento de consultas, com autenticação JWT, controle de acesso por perfil, painel administrativo e integração com APIs externas. Feito com Vue.js, TypeScript, Node.js, Express e MongoDB. _Em finalização._
 - [Bikcraft](https://github.com/PauloHBitencourt/Bikcraft) — Site institucional responsivo para uma marca fictícia de bicicletas elétricas, feito com HTML, CSS e JavaScript. [Ver aplicação](https://bikcraft-plum.vercel.app/)
 - [Portfólio](https://paulob.vercel.app/) — Meu portfólio pessoal com projetos, formação e contato.
 
