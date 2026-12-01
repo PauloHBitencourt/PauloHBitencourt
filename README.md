@@ -11,8 +11,8 @@ Desenvolvedor Front-End e estudante de Sistemas de Informação.
 ## 🚀 Projetos em destaque
 
 - **Christian Prudêncio · Fisioterapia** — Landing page profissional para fisioterapeuta, feita como projeto freelancer para cliente real: agendamento pelo WhatsApp, menu e perguntas frequentes acessíveis, animações com GSAP e consentimento de cookies (LGPD). Feito com React, Vite e GSAP. [Ver site](https://www.christianprudencio.com.br/)
-- **ASPPMT** — Site institucional e painel administrativo para a Associação dos Servidores da Prefeitura Municipal de Tubarão/SC, com benefícios e convênios, notícias, eventos e solicitação de associação. Feito com Next.js, TypeScript e Tailwind CSS. _Em desenvolvimento._
-- **Clínica Médica** — Sistema full stack para agendamento de consultas, com autenticação JWT, controle de acesso por perfil, painel administrativo e integração com APIs externas. Feito com Vue.js, TypeScript, Node.js, Express e MongoDB. _Em desenvolvimento._
+- **ASPPMT** — Site institucional e painel administrativo para a Associação dos Servidores da Prefeitura Municipal de Tubarão/SC. Planejamento e base técnica prontos; as telas são a próxima etapa. Feito com Next.js, TypeScript e Tailwind CSS. _Em desenvolvimento._
+- **Clínica Médica** — Sistema full stack para agendamento de consultas, com sessão por cookie HttpOnly, controle de acesso por perfil, painel administrativo e previsão de chuva pela API Open-Meteo. Feito com Vue.js, TypeScript, Node.js, Express e MongoDB. _Em desenvolvimento._
 - [Bikcraft](https://github.com/PauloHBitencourt/Bikcraft) — Site institucional responsivo para uma marca fictícia de bicicletas elétricas, feito com HTML, CSS e JavaScript. [Ver aplicação](https://bikcraft-plum.vercel.app/)
 - [Portfólio](https://paulob.vercel.app/) — Meu portfólio pessoal com projetos, formação e contato.
 
